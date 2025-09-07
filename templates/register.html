@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>HJSS Register</title>
+        <link rel="stylesheet" href="static/css/styles.css">
+    </head>
+    <body>
+        <header>
+                <div class="navbar">
+                    <a class="option" href="http://127.0.0.1:5000">Homepage</a>
+                    <a class="option" href="http://127.0.0.1:5000/login">Login</a>
+                    <a class="active" href="http://127.0.0.1:5000/register">Register</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable">Timetable</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable-coach">Timetable-coach</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable-day">Timetable-day</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable-grade">Timetable-grade</a>
+                </div>
+                <h1>Register your account here</h1>
+        </header>
+        <div class="form">
+            <h2>Registration Form</h2>
+            <form action="">
+                <label for="first">First Name:</label>
+                <input type="text" id="first" name="first" required>
+
+                <label for="last">Second Name:</label>
+                <input type="text" id="last" name="last" required>
+
+                <label for="age">Age:</label>
+                <input type="text" id="age" name="age" required>
+
+                <label>Gender:</label>
+                <label>
+                    <input type="radio" name="gender" value="male" required> Male
+                </label>
+                <label>
+                    <input type="radio" name="gender" value="female" required> Female
+                </label>
+                <label>
+                    <input type="radio" name="gender" value="other" required> Other
+                </label>    
+                <br>
+
+                <label for="phone">Emergency Contact Phone Number:</label>
+                <input type="text" id="phone" name="phone" required>
+
+                <label for="grade">Grade:</label>
+                <select id="grade" name="grade" required>
+                    <option value="grade1">
+                        Grade 1
+                    </option>
+                    <option value="grade2">
+                        Grade 2
+                    </option>
+                    <option value="grade3">
+                        Grade 3
+                    </option>
+                    <option value="grade4">
+                        Grade 4
+                    </option>
+                    <option value="grade5">
+                        Grade 5
+                    </option>
+                </select>
+
+                <label for="medical">Medical Needs:</label>
+                <textarea name="medical" rows="3" cols="38" placeholder="Enter any medical needs here">
+                </textarea>
+
+                <label for="email">Email/Username:</label>
+                <input type="text" id="email" name="email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" pattern="^(?=.*\d)(?=.*[a-zA-Z])(?=.*[^a-zA-Z0-9])\S{8,}$"
+                    title="Password must contain at least one number, one alphabet, one symbol and be atleas 8 characters long" required>
+
+                <label for="repassword">Re-type Password:</label>
+                <input type="password" id="repassword" name="repassword" required>
+
+
+                <button type="submit">
+                    submit
+                </button>
+            </form>
+        </div>
+    </body>
+</html>

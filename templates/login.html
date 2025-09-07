@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>HJSS Login</title>
+        <link rel="stylesheet" href="static/css/styles.css">
+    </head>
+    <body>
+        <header>
+                <div class="navbar">
+                    <a class="option" href="http://127.0.0.1:5000">Homepage</a>
+                    <a class="active" href="http://127.0.0.1:5000/login">Login</a>
+                    <a class="option" href="http://127.0.0.1:5000/register">Register</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable">Timetable</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable-coach">Timetable-coach</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable-day">Timetable-day</a>
+                    <a class="option" href="http://127.0.0.1:5000/timetable-grade">Timetable-grade</a>
+                </div>
+                <h1>Login</h1>
+        </header>
+        <div class="form">
+            <form action="">
+                <label for="email">Email/Username:</label>
+                <input type="text" id="email" name="email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <label>Remember Me:</label>
+                <label>
+                    <input type="checkbox" name="checkbox" value="remember">
+                </label>
+
+                <label>Don't have an account?</label>
+                <a href="http://127.0.0.1:5000/register">click here to make one.</a>
+
+                <button type="submit">
+                    submit
+                </button>
+          </form>
+        </div>
+    </body>
+</html>
